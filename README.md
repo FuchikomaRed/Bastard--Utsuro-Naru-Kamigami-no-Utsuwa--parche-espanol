@@ -2,7 +2,7 @@
 
 Parche de traducción **japonés → español (España)** para *Bastard!! ~Ankoku no Hakai-shin~* (PlayStation, 1996, Shueisha / Seta), tratamiento de **«tú»**.
 
-> **Estado: beta jugable (v0.62).** Historia, diálogos, menús, combate, nombres, epílogos, tarjeta de memoria y botones del título están traducidos. Aproximadamente el 90–95 % del texto está localizado y la prueba completa del juego sigue en curso. Consulta *Limitaciones conocidas*.
+> **Estado: beta jugable (v0.62).** Historia, diálogos, menús, combate, nombres, epílogos, tarjeta de memoria y botones del título están traducidos. Aproximadamente el 95–98 % del texto está localizado y la prueba completa del juego sigue en curso. Consulta *Limitaciones conocidas*.
 
 ## Aviso legal
 Este repositorio **no contiene el juego ni ninguna ROM/ISO**. Solo incluye un parche diferencial (BPS) que modifica **únicamente** una copia que ya poseas legítimamente. No se ofrece ni se da soporte para obtener la imagen original.
@@ -73,5 +73,6 @@ Debe salir `5e9a671ec9d651832e91954cf17ee6081465873d3b63ee1420d811d9d7007147`.
 Abre un *issue* con: captura de pantalla (o *save state*), el momento del juego y, si puedes, el texto que ves. Con eso se prepara una nueva versión del parche.
 
 ## Créditos
-Localización, ingeniería inversa y parche: *(tu nombre / alias)*.
+Localización, ingeniería inversa y parche: FuchikomaRed.
+Se han utilizado herramientas de IA.
 Material original © Kazushi Hagiwara / Shueisha / Seta. Proyecto de aficionados, sin ánimo de lucro y sin relación con los titulares de derechos.
